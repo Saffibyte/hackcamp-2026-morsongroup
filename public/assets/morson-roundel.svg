@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Placeholder Morson roundel: Morson Red circle, white "m" split by a 45-degree cut.
+     Swap in official artwork by saving morson-roundel.png beside this file (served at this .svg URL). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-label="Morson">
+  <circle cx="40" cy="40" r="40" fill="#ff0042"/>
+  <path d="M24 57V38a8 8 0 0 1 16 0v19M40 38a8 8 0 0 1 16 0v19" fill="none" stroke="#ffffff" stroke-width="9"/>
+  <path d="M20 66L60 26" stroke="#ff0042" stroke-width="3.5"/>
+</svg>

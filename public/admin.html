@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard Admin · Morson Praxis</title>
+  <link rel="icon" href="/assets/morson-roundel.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --morson-black: #071e29; --morson-red: #ff0042; --nexus-green: #009c82;
+      --canvas: #f4f6f8; --border: #e2e8f0; --muted: #5b6b78; --radius: 6px;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--canvas); color: var(--morson-black); font: 15px/1.5 'Inter Tight', 'Segoe UI', Arial, sans-serif; }
+    header { background: var(--morson-black); color: #fff; display: flex; align-items: center; gap: 24px; padding: 24px 28px; }
+    /* Official wordmark ~9.9:1; clear space of at least one logo-height (24px) on every side */
+    header img { height: 24px; width: auto; flex: none; margin-right: 4px; }
+    header h1 { font: 700 20px 'Space Grotesk', Arial, sans-serif; margin: 0; padding-left: 16px; border-left: 3px solid var(--morson-red); }
+    header a { margin-left: auto; color: #fff; font-weight: 600; text-decoration: none; border: 1px solid rgba(255,255,255,.35); padding: 6px 14px; border-radius: var(--radius); }
+    main { max-width: 1180px; margin: 0 auto; padding: 24px 28px 120px; }
+    .tabs { display: flex; gap: 8px; margin-bottom: 16px; }
+    .tabs button { font: 600 14px 'Space Grotesk', Arial, sans-serif; text-transform: uppercase; letter-spacing: .08em; background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 8px 16px; cursor: pointer; }
+    .tabs button[aria-selected="true"] { background: var(--morson-black); color: #fff; border-color: var(--morson-black); }
+    .card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 20px 22px; margin-bottom: 16px; }
+    .card h2 { font: 700 13px 'Space Grotesk', Arial, sans-serif; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); margin: 0 0 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px 18px; }
+    label { display: block; font-weight: 600; font-size: 13px; margin-bottom: 4px; }
+    input, select, textarea { width: 100%; font: inherit; border: 1px solid #cbd5e1; border-radius: 4px; padding: 7px 9px; background: #fff; color: inherit; }
+    textarea { resize: vertical; min-height: 84px; }
+    #rawJson { min-height: 60vh; font: 13px/1.45 Consolas, 'Courier New', monospace; }
+    .hint { color: var(--muted); font-size: 13px; margin: 0 0 12px; }
+    .bar { position: fixed; left: 0; right: 0; bottom: 0; background: #fff; border-top: 1px solid var(--border); padding: 12px 28px; display: flex; gap: 12px; align-items: center; }
+    .btn { font: 700 14px 'Space Grotesk', Arial, sans-serif; text-transform: uppercase; letter-spacing: .08em; border-radius: var(--radius); padding: 10px 20px; cursor: pointer; border: 1px solid var(--morson-black); background: #fff; color: var(--morson-black); }
+    .btn--primary { background: var(--morson-red); border-color: var(--morson-red); color: #fff; }
+    #status { font-weight: 600; }
+    #status.ok { color: var(--nexus-green); }
+    #status.err { color: #c00032; }
+    #errors { color: #c00032; margin: 0; padding-left: 18px; max-height: 30vh; overflow: auto; }
+    [hidden] { display: none !important; }
+
+    /* Session chip + sign out in the dark header */
+    .session { margin-left: auto; display: flex; align-items: center; gap: 12px; font-size: 14px; }
+    .session + a { margin-left: 0; }
+    .role { font: 700 11px 'Space Grotesk', Arial, sans-serif; text-transform: uppercase; letter-spacing: .1em; padding: 3px 9px; border-radius: 999px; background: rgba(255,255,255,.14); }
+    .role--ceo { background: var(--morson-red); }
+    .role--admin { background: var(--nexus-green); }
+    .linkbtn { font: 600 14px 'Inter Tight', Arial, sans-serif; color: #fff; background: none; border: 1px solid rgba(255,255,255,.35); padding: 6px 14px; border-radius: var(--radius); cursor: pointer; }
+
+    /* Sign-in screen (light surface: full-colour logos) */
+    .signin { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 32px 16px; gap: 20px; }
+    .signin__card { width: min(420px, 100%); background: #fff; border: 1px solid var(--border); border-top: 4px solid var(--morson-red); border-radius: var(--radius); padding: 32px; }
+    /* Clear space: the logo keeps at least its own height free around it */
+    .signin__logo { display: block; height: 22px; width: auto; margin: 6px 0 28px; }
+    .signin__card h1 { font: 700 24px 'Space Grotesk', Arial, sans-serif; margin: 0 0 4px; }
+    .signin__card form { display: grid; gap: 14px; margin-top: 20px; }
+    .signin__card .btn { width: 100%; }
+    .signin__error { color: #c00032; font-weight: 600; margin: 0; min-height: 1.5em; }
+    .signin__group { display: flex; align-items: center; gap: 10px; margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+    .signin__group img { height: 26px; width: auto; }
+
+    .legal { color: var(--muted); font-size: 12px; white-space: nowrap; }
+    /* Footer lock-up: notice + Morson Group logo. Clear space >= width of the "s" (~0.4 x logo height). */
+    .bar__brand { margin-left: auto; display: flex; align-items: center; gap: 16px; }
+    .bar__brand img { height: 26px; width: auto; flex: none; margin: 0 4px; }
+
+    .notice { background: #fff7d6; border: 1px solid #f5d76e; border-radius: var(--radius); padding: 10px 14px; font-weight: 600; margin: 0 0 16px; }
+    .btn:disabled { opacity: .45; cursor: not-allowed; }
+    input:disabled, select:disabled, textarea:disabled { background: #f1f4f7; color: #46535e; }
+
+    /* CEO panel */
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th { text-align: left; font: 600 12px 'Space Grotesk', Arial, sans-serif; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); border-bottom: 1px solid var(--border); padding: 6px 8px; }
+    td { border-bottom: 1px solid var(--border); padding: 8px; vertical-align: middle; }
+    td select { width: auto; }
+    .audit-wrap { max-height: 420px; overflow: auto; }
+    .newuser { display: grid; grid-template-columns: 1fr 1fr 160px auto; gap: 10px; align-items: end; margin-top: 16px; }
+    .msg { font-weight: 600; margin: 10px 0 0; }
+    .msg.ok { color: var(--nexus-green); }
+    .msg.err { color: #c00032; }
+  </style>
+</head>
+<body>
+  <section class="signin" id="signinView" hidden>
+    <div class="signin__card">
+      <img class="signin__logo" src="/assets/morson-praxis-logo.svg" alt="Morson Praxis">
+      <h1>Dashboard Admin</h1>
+      <p class="hint" style="margin:0">Sign in to view or update the Communications Dashboard.</p>
+      <form id="signinForm" novalidate>
+        <div><label for="loginUser">Username</label><input id="loginUser" name="username" autocomplete="username" required></div>
+        <div><label for="loginPass">Password</label><input id="loginPass" name="password" type="password" autocomplete="current-password" required></div>
+        <p class="signin__error" id="signinError" role="alert"></p>
+        <button class="btn btn--primary" type="submit" id="signinBtn">Sign in</button>
+      </form>
+      <div class="signin__group"><img src="/assets/morson-group-logo.svg" alt="Morson Group"><span>A Morson Group company</span></div>
+    </div>
+    <small class="legal">© 2026 Morson Group. Morson Praxis™ — All rights reserved.</small>
+  </section>
+
+  <div id="editorView" hidden>
+  <header>
+    <img src="/assets/morson-praxis-white.svg" alt="Morson Praxis">
+    <h1>Dashboard Admin</h1>
+    <div class="session"><span id="whoName"></span><span class="role" id="whoRole"></span><button class="linkbtn" id="signoutBtn" type="button">Sign out</button></div>
+    <a href="/" target="_blank" rel="noopener">Open TV view ↗</a>
+  </header>
+
+  <main>
+    <p class="notice" id="readonlyNotice" hidden>Read-only Employee access: you can view the dashboard data, but only an Admin or the CEO can save changes.</p>
+    <p class="hint">Changes are validated on the server, saved to the SQLite database and copied to <code>data/dashboard.json</code>. The TV view picks them up automatically at the start of its next rotation loop. You can also edit that file directly in any text editor.</p>
+
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" aria-selected="true" data-tab="quick">Quick edit</button>
+      <button type="button" role="tab" aria-selected="false" data-tab="raw">Full JSON</button>
+      <button type="button" role="tab" aria-selected="false" data-tab="ceo" id="ceoTabBtn" hidden>CEO Panel</button>
+    </div>
+
+    <section id="tab-quick">
+      <div class="card">
+        <h2>General</h2>
+        <div class="grid">
+          <div><label for="year">Year</label><input id="year" type="number" min="2000" max="2100"></div>
+          <div><label for="currentMonth">Current month (YTD view ends here)</label><select id="currentMonth"></select></div>
+          <div><label for="rotationSeconds">Seconds per department</label><input id="rotationSeconds" type="number" min="5" max="600"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Monthly figures</h2>
+        <p class="hint">Pick a month, edit its figures and messages. YTD totals are calculated automatically.</p>
+        <div class="grid">
+          <div><label for="editMonth">Month</label><select id="editMonth"></select></div>
+        </div>
+        <div class="grid" id="monthFields" style="margin-top:12px"></div>
+      </div>
+
+      <div class="card">
+        <h2>Standing bulletins</h2>
+        <p class="hint">Optional. Shown only in months that have no monthly bulletin (set above).</p>
+        <div class="grid" style="grid-template-columns:1fr 1fr">
+          <div><label for="hsTitle">H&amp;S bulletin title</label><input id="hsTitle"><label for="hsBody" style="margin-top:8px">H&amp;S bulletin text</label><textarea id="hsBody"></textarea></div>
+          <div><label for="hrTitle">HR bulletin title</label><input id="hrTitle"><label for="hrBody" style="margin-top:8px">HR bulletin text</label><textarea id="hrBody"></textarea></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>IT system &amp; build statuses</h2>
+        <div class="grid" id="statusFields"></div>
+      </div>
+
+      <p class="hint">Bank holidays, paydays, status notes / build versions, and standing benefit / payroll / project lists are edited in the <strong>Full JSON</strong> tab.</p>
+    </section>
+
+    <section id="tab-raw" hidden>
+      <div class="card">
+        <h2>data/dashboard.json</h2>
+        <textarea id="rawJson" spellcheck="false" aria-label="Dashboard JSON"></textarea>
+      </div>
+    </section>
+
+    <section id="tab-ceo" hidden>
+      <div class="card">
+        <h2>User management</h2>
+        <table>
+          <thead><tr><th>Username</th><th>Role</th><th>Created</th></tr></thead>
+          <tbody id="userRows"></tbody>
+        </table>
+        <form class="newuser" id="newUserForm" novalidate>
+          <div><label for="nuName">New username</label><input id="nuName" autocomplete="off"></div>
+          <div><label for="nuPass">Temporary password (8+ characters)</label><input id="nuPass" type="password" autocomplete="new-password"></div>
+          <div><label for="nuRole">Role</label><select id="nuRole"><option value="employee">Employee</option><option value="admin">Admin</option><option value="ceo">CEO</option></select></div>
+          <button class="btn" type="submit">Add user</button>
+        </form>
+        <p class="msg" id="userMsg" role="status"></p>
+      </div>
+      <div class="card">
+        <h2>Audit log</h2>
+        <div class="audit-wrap">
+          <table>
+            <thead><tr><th>When</th><th>User</th><th>Role</th><th>Action</th><th>Summary</th></tr></thead>
+            <tbody id="auditRows"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <ul id="errors" hidden></ul>
+  </main>
+
+  <div class="bar">
+    <button class="btn btn--primary" id="saveBtn" type="button">Save changes</button>
+    <button class="btn" id="reloadBtn" type="button">Discard &amp; reload</button>
+    <span id="status" role="status"></span>
+    <div class="bar__brand">
+      <small class="legal">© 2026 Morson Group. Morson Praxis™ — All rights reserved.</small>
+      <img src="/assets/morson-group-logo.svg" alt="Morson Group">
+    </div>
+  </div>
+  </div>
+
+  <script src="/metrics.js"></script>
+  <script src="/admin.js"></script>
+</body>
+</html>

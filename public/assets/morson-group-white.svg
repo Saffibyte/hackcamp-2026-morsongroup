@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Placeholder Morson secondary logo, REVERSED (for Morson Black #071e29 backgrounds):
+     red roundel + white "morson" wordmark with the 45-degree cut on the final "n".
+     Swap in official artwork by saving morson-group-white.png beside this file (served at this .svg URL). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 80" role="img" aria-label="Morson">
+  <circle cx="40" cy="40" r="40" fill="#ff0042"/>
+  <path d="M24 57V38a8 8 0 0 1 16 0v19M40 38a8 8 0 0 1 16 0v19" fill="none" stroke="#ffffff" stroke-width="9"/>
+  <path d="M20 66L60 26" stroke="#ff0042" stroke-width="3.5"/>
+  <g transform="translate(100 -6) scale(1.2)" fill="none" stroke="#ffffff" stroke-width="8">
+    <path d="M8 60V40a10 10 0 0 1 20 0v20M28 40a10 10 0 0 1 20 0v20"/>
+    <circle cx="77" cy="43" r="13"/>
+    <path d="M106 60V40a12 12 0 0 1 12-12"/>
+    <path d="M150 32C147 29 143 30 139 30C133 30 129 33 129 36.5C129 40 133 43 139 43C145 43 150 46 150 49.5C150 53 146 56 139 56C134 56 130 55 127 52"/>
+    <circle cx="177" cy="43" r="13"/>
+    <path d="M206 60V40a10 10 0 0 1 20 0v4"/>
+    <path d="M222 44H230V58L222 66Z" fill="#ffffff" stroke="none"/>
+  </g>
+</svg>

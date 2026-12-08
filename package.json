@@ -1,0 +1,17 @@
+{
+  "name": "morson-praxis-comms-dashboard",
+  "version": "1.0.0",
+  "description": "Morson Praxis Communications Dashboard - full-screen 16:9 TV view with department rotation, news ticker and JSON admin editor.",
+  "main": "src/server.js",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test \"tests/**/*.test.js\""
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

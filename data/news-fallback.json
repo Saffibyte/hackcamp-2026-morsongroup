@@ -1,0 +1,11 @@
+{
+  "_note": "Shown in the LATEST NEWS ticker whenever the live news source is offline or returns no parseable headlines. Edit freely - each item needs a title; url is optional.",
+  "items": [
+    { "title": "Welcome to the Morson Praxis Communications Dashboard", "url": null },
+    { "title": "Christmas office closure runs from 25 December to 1 January - emergency IT cover remains on ext. 2200", "url": null },
+    { "title": "Q4 bid pipeline passes £5m in live bid value", "url": null },
+    { "title": "Reminder: complete your mandatory H&S refresher training before year end", "url": null },
+    { "title": "New starters - please collect your site passes from reception", "url": null },
+    { "title": "Staff survey closes Friday - every response counts", "url": null }
+  ]
+}

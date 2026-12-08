@@ -1,0 +1,546 @@
+{
+  "meta": {
+    "title": "Communications Dashboard",
+    "organisation": "Morson Praxis",
+    "year": 2026,
+    "currentMonth": 12,
+    "rotationSeconds": 30,
+    "lastUpdated": "2026-12-07T23:30:49.169Z"
+  },
+  "businessDevelopment": {
+    "monthly": [
+      {
+        "month": 1,
+        "bids": 31,
+        "liveBids": 2,
+        "liveBidsValue": 98000,
+        "currentLeads": 12
+      },
+      {
+        "month": 2,
+        "bids": 124,
+        "liveBids": 1,
+        "liveBidsValue": 120000,
+        "currentLeads": 23
+      },
+      {
+        "month": 3,
+        "bids": 78,
+        "liveBids": 3,
+        "liveBidsValue": 540000,
+        "currentLeads": 16
+      },
+      {
+        "month": 4,
+        "bids": 84,
+        "liveBids": 5,
+        "liveBidsValue": 101000,
+        "currentLeads": 21
+      },
+      {
+        "month": 5,
+        "bids": 27,
+        "liveBids": 4,
+        "liveBidsValue": 64000,
+        "currentLeads": 13
+      },
+      {
+        "month": 6,
+        "bids": 65,
+        "liveBids": 7,
+        "liveBidsValue": 750000,
+        "currentLeads": 33
+      },
+      {
+        "month": 7,
+        "bids": 94,
+        "liveBids": 2,
+        "liveBidsValue": 41500,
+        "currentLeads": 41
+      },
+      {
+        "month": 8,
+        "bids": 52,
+        "liveBids": 6,
+        "liveBidsValue": 120500,
+        "currentLeads": 49
+      },
+      {
+        "month": 9,
+        "bids": 88,
+        "liveBids": 8,
+        "liveBidsValue": 875000,
+        "currentLeads": 35
+      },
+      {
+        "month": 10,
+        "bids": 43,
+        "liveBids": 11,
+        "liveBidsValue": 2005250,
+        "currentLeads": 24
+      },
+      {
+        "month": 11,
+        "bids": 56,
+        "liveBids": 15,
+        "liveBidsValue": 2501250,
+        "currentLeads": 54
+      },
+      {
+        "month": 12,
+        "bids": 74,
+        "liveBids": 31,
+        "liveBidsValue": 3205000,
+        "currentLeads": 45
+      }
+    ]
+  },
+  "healthSafety": {
+    "monthly": [
+      {
+        "month": 1,
+        "accidents": 2,
+        "absences": 12,
+        "bulletin": "Please check with your Line manager for updates on your nominated Fire Marshalls and First Aiders. Also please familiarise yourself with Emergency Exit and Assembly points for Emergencies."
+      },
+      {
+        "month": 2,
+        "accidents": 1,
+        "absences": 15,
+        "bulletin": "Please check with your Line manager for updates on your nominated Fire Marshalls and First Aiders. Also please familiarise yourself with Emergency Exit and Assembly points for Emergencies."
+      },
+      {
+        "month": 3,
+        "accidents": 3,
+        "absences": 14,
+        "bulletin": "Please check your alloted training courses are up to date for Health and Safety awareness. Please check with your Line manager for updates on your nominated Fire Marshalls and First Aiders. Also please familiarise yourself with Emergency Exit and Assembly points for Emergencies."
+      },
+      {
+        "month": 4,
+        "accidents": 3,
+        "absences": 13,
+        "bulletin": "Please check with your Line manager for updates on your nominated Fire Marshalls and First Aiders. Also please familiarise yourself with Emergency Exit and Assembly points for Emergencies."
+      },
+      {
+        "month": 5,
+        "accidents": 4,
+        "absences": 18,
+        "bulletin": "Please check with your Line manager for updates on your nominated Fire Marshalls and First Aiders. Also please familiarise yourself with Emergency Exit and Assembly points for Emergencies."
+      },
+      {
+        "month": 6,
+        "accidents": 2,
+        "absences": 12,
+        "bulletin": "Please check your alloted training courses are up to date for Health and Safety awareness. Please check with your Line manager for updates on your nominated Fire Marshalls and First Aiders. Also please familiarise yourself with Emergency Exit and Assembly points for Emergencies."
+      },
+      {
+        "month": 7,
+        "accidents": 2,
+        "absences": 23,
+        "bulletin": "Please check with your Line manager for updates on your nominated Fire Marshalls and First Aiders. Also please familiarise yourself with Emergency Exit and Assembly points for Emergencies."
+      },
+      {
+        "month": 8,
+        "accidents": 1,
+        "absences": 28,
+        "bulletin": "Please check with your Line manager for updates on your nominated Fire Marshalls and First Aiders. Also please familiarise yourself with Emergency Exit and Assembly points for Emergencies."
+      },
+      {
+        "month": 9,
+        "accidents": 3,
+        "absences": 24,
+        "bulletin": "Please check your alloted training courses are up to date for Health and Safety awareness. Please check with your Line manager for updates on your nominated Fire Marshalls and First Aiders. Also please familiarise yourself with Emergency Exit and Assembly points for Emergencies."
+      },
+      {
+        "month": 10,
+        "accidents": 5,
+        "absences": 17,
+        "bulletin": "Please check with your Line manager for updates on your nominated Fire Marshalls and First Aiders. Also please familiarise yourself with Emergency Exit and Assembly points for Emergencies."
+      },
+      {
+        "month": 11,
+        "accidents": 2,
+        "absences": 23,
+        "bulletin": "Please check with your Line manager for updates on your nominated Fire Marshalls and First Aiders. Also please familiarise yourself with Emergency Exit and Assembly points for Emergencies."
+      },
+      {
+        "month": 12,
+        "accidents": 3,
+        "absences": 31,
+        "bulletin": "Please contact your Department Representative for any required courses in First Aid and Fire Marshalling. Also please familiarise yourself with Emergency Exit and Assembly points for Emergencies."
+      }
+    ],
+    "bulletin": {
+      "title": "H&S Bulletin",
+      "body": ""
+    }
+  },
+  "itSystems": {
+    "monthly": [
+      {
+        "month": 1,
+        "scheduledOutageDays": 1
+      },
+      {
+        "month": 2,
+        "scheduledOutageDays": 3
+      },
+      {
+        "month": 3,
+        "scheduledOutageDays": 2
+      },
+      {
+        "month": 4,
+        "scheduledOutageDays": 0
+      },
+      {
+        "month": 5,
+        "scheduledOutageDays": 1
+      },
+      {
+        "month": 6,
+        "scheduledOutageDays": 3
+      },
+      {
+        "month": 7,
+        "scheduledOutageDays": 5
+      },
+      {
+        "month": 8,
+        "scheduledOutageDays": 2
+      },
+      {
+        "month": 9,
+        "scheduledOutageDays": 0
+      },
+      {
+        "month": 10,
+        "scheduledOutageDays": 4
+      },
+      {
+        "month": 11,
+        "scheduledOutageDays": 3
+      },
+      {
+        "month": 12,
+        "scheduledOutageDays": 1
+      }
+    ],
+    "systems": [
+      {
+        "name": "Database 1 Dev",
+        "status": "Offline",
+        "note": "unpatched"
+      },
+      {
+        "name": "Database 2 Dev",
+        "status": "Online",
+        "note": "patched"
+      },
+      {
+        "name": "Database UK Live",
+        "status": "Online",
+        "note": "patched"
+      },
+      {
+        "name": "Database EU West Live",
+        "status": "Offline",
+        "note": "unpatched"
+      },
+      {
+        "name": "Database EU South Live",
+        "status": "Online",
+        "note": "patched"
+      },
+      {
+        "name": "Morson Web App Dev",
+        "status": "Offline",
+        "note": "not updated"
+      },
+      {
+        "name": "Morson Web App Live",
+        "status": "Online",
+        "note": "up to date"
+      },
+      {
+        "name": "Morson API Dev",
+        "status": "Offline",
+        "note": "not updated"
+      },
+      {
+        "name": "Morson API Live",
+        "status": "Online",
+        "note": "up to date"
+      }
+    ],
+    "builds": [
+      {
+        "name": "Morson Main Timesheet Tracker",
+        "status": "Successful build",
+        "note": "",
+        "version": "V2.4"
+      },
+      {
+        "name": "Morson Accounts Management App",
+        "status": "Successful build",
+        "note": "",
+        "version": "V25.4"
+      },
+      {
+        "name": "Morson HR website",
+        "status": "Build fail",
+        "note": "see logs",
+        "version": "V3.0"
+      },
+      {
+        "name": "Morson BIM Modelling Tool",
+        "status": "Successful build",
+        "note": "",
+        "version": "V7.0"
+      }
+    ]
+  },
+  "hr": {
+    "monthly": [
+      {
+        "month": 1,
+        "bulletin": "Don't forget to book your required Annual leave by end of Quarter One.",
+        "benefits": "Please check payslip for Total Annual Leave remaining and Pension contributions."
+      },
+      {
+        "month": 2,
+        "bulletin": "Don't forget to book your required Annual leave by end of Quarter One.",
+        "benefits": "Please check payslip for Total Annual Leave remaining and Pension contributions."
+      },
+      {
+        "month": 3,
+        "bulletin": "Don't forget to book your required Annual leave by end of Quarter One.",
+        "benefits": "Please check payslip for Total Annual Leave remaining and Pension contributions."
+      },
+      {
+        "month": 4,
+        "bulletin": "Don't forget to book your required Annual leave by end of Quarter Two.",
+        "benefits": "Please check payslips for Performance Related Bonus Details, Total Annual Leave remaining and Pension contributions."
+      },
+      {
+        "month": 5,
+        "bulletin": "Don't forget to book your required Annual leave by end of Quarter Two.",
+        "benefits": "Please check payslip for Total Annual Leave remaining and Pension contributions."
+      },
+      {
+        "month": 6,
+        "bulletin": "Don't forget to book your required Annual leave by end of Quarter Two.",
+        "benefits": "Please check payslip for Total Annual Leave remaining and Pension contributions."
+      },
+      {
+        "month": 7,
+        "bulletin": "Don't forget to book your required Annual leave by end of Quarter Three.",
+        "benefits": "Please check payslip for Total Annual Leave remaining and Pension contributions."
+      },
+      {
+        "month": 8,
+        "bulletin": "Don't forget to book your required Annual leave by end of Quarter Three.",
+        "benefits": "Please check payslip for Total Annual Leave remaining and Pension contributions."
+      },
+      {
+        "month": 9,
+        "bulletin": "Don't forget to book your required Annual leave by end of Quarter Three.",
+        "benefits": "Please check payslip for Total Annual Leave remaining and Pension contributions."
+      },
+      {
+        "month": 10,
+        "bulletin": "Don't forget to book your required Annual leave by end of Quarter Four - only 5 days can be carried over into 2027.",
+        "benefits": "Please check payslip for Total Annual Leave remaining and Pension contributions."
+      },
+      {
+        "month": 11,
+        "bulletin": "Don't forget to book your required Annual leave by end of Quarter Four - only 5 days can be carried over into 2027.",
+        "benefits": "Please check payslip for Total Annual Leave remaining and Pension contributions."
+      },
+      {
+        "month": 12,
+        "bulletin": "Don't forget to book your required Annual leave by end of Quarter Four - only 5 days can be carried over into 2027.",
+        "benefits": "Please check payslips for Christmas Bonus Details, Total Annual Leave remaining and Pension contributions."
+      }
+    ],
+    "bulletin": {
+      "title": "HR Bulletin",
+      "body": ""
+    },
+    "bankHolidays": [
+      {
+        "date": "2026-01-01",
+        "name": "Bank Holiday"
+      },
+      {
+        "date": "2026-04-03",
+        "name": "Bank Holiday"
+      },
+      {
+        "date": "2026-04-06",
+        "name": "Bank Holiday"
+      },
+      {
+        "date": "2026-05-04",
+        "name": "Bank Holiday"
+      },
+      {
+        "date": "2026-05-25",
+        "name": "Bank Holiday"
+      },
+      {
+        "date": "2026-08-31",
+        "name": "Bank Holiday"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Bank Holiday"
+      },
+      {
+        "date": "2026-12-28",
+        "name": "Bank Holiday"
+      }
+    ],
+    "benefits": []
+  },
+  "commercial": {
+    "monthly": [
+      {
+        "month": 1,
+        "payrollBulletin": "Please submit all Expense Claims and Timesheets (including Overtime) by the deadline of 21st January 2026.",
+        "bestProjects": [
+          "Project NR243 Rail Track Maintenance 3D Scanner"
+        ]
+      },
+      {
+        "month": 2,
+        "payrollBulletin": "Please submit all Expense Claims and Timesheets (including Overtime) by the deadline of 20th February 2026.",
+        "bestProjects": [
+          "Project SL284 Silo Waste Tracker"
+        ]
+      },
+      {
+        "month": 3,
+        "payrollBulletin": "Please submit all Expense Claims and Timesheets (including Overtime) by the deadline of 20th March 2026.",
+        "bestProjects": [
+          "Project ST163 UK Aviation Auth Hanger 3D Visualisation"
+        ]
+      },
+      {
+        "month": 4,
+        "payrollBulletin": "Please check your Pension statement for Financial year. Please submit all Expense Claims and Timesheets (including Overtime) by the deadline of 21st April 2026.",
+        "bestProjects": [
+          "Project SL284 Silo Waste Tracker"
+        ]
+      },
+      {
+        "month": 5,
+        "payrollBulletin": "Please submit all Expense Claims and Timesheets (including Overtime) by the deadline of 21st May 2026.",
+        "bestProjects": [
+          "Project MD114 Submarine Generator Design Tool"
+        ]
+      },
+      {
+        "month": 6,
+        "payrollBulletin": "Please submit all Expense Claims and Timesheets (including Overtime) by the deadline of 19th June 2026.",
+        "bestProjects": [
+          "Project NR243 Rail track maintenance scanner"
+        ]
+      },
+      {
+        "month": 7,
+        "payrollBulletin": "Please submit all Expense Claims and Timesheets (including Overtime) by the deadline of 21st July 2026.",
+        "bestProjects": [
+          "Project SL284 Silo Waste Tracker"
+        ]
+      },
+      {
+        "month": 8,
+        "payrollBulletin": "Please submit all Expense Claims and Timesheets (including Overtime) by the deadline of 21st August 2026.",
+        "bestProjects": [
+          "Project ST163 UK Aviation Auth Hanger 3D Visualisation"
+        ]
+      },
+      {
+        "month": 9,
+        "payrollBulletin": "Please submit all Expense Claims and Timesheets (including Overtime) by the deadline of 21st September 2026.",
+        "bestProjects": [
+          "Project NR243 Rail Track Maintenance 3D Scanner"
+        ]
+      },
+      {
+        "month": 10,
+        "payrollBulletin": "Please submit all Expense Claims and Timesheets (including Overtime) by the deadline of 21st October 2026.",
+        "bestProjects": [
+          "Project MD114 Submarine Generator Design Tool"
+        ]
+      },
+      {
+        "month": 11,
+        "payrollBulletin": "Please submit all Expense Claims and Timesheets (including Overtime) by the deadline of 20th November 2026.",
+        "bestProjects": [
+          "Project ST163 UK Aviation Auth Hanger 3D Visualisation"
+        ]
+      },
+      {
+        "month": 12,
+        "payrollBulletin": "December's Salary will be on the earlier date of 22nd December. Please submit all Expense Claims and Timesheets (including Overtime) by the deadline of 15th December 2026.",
+        "bestProjects": [
+          "Project MD443 Drone Navigation Software Update"
+        ]
+      }
+    ],
+    "paydays": [
+      {
+        "month": 1,
+        "date": "2026-01-28"
+      },
+      {
+        "month": 2,
+        "date": "2026-02-27"
+      },
+      {
+        "month": 3,
+        "date": "2026-03-27"
+      },
+      {
+        "month": 4,
+        "date": "2026-04-28"
+      },
+      {
+        "month": 5,
+        "date": "2026-05-28"
+      },
+      {
+        "month": 6,
+        "date": "2026-06-26"
+      },
+      {
+        "month": 7,
+        "date": "2026-07-28"
+      },
+      {
+        "month": 8,
+        "date": "2026-08-28"
+      },
+      {
+        "month": 9,
+        "date": "2026-09-28"
+      },
+      {
+        "month": 10,
+        "date": "2026-10-28"
+      },
+      {
+        "month": 11,
+        "date": "2026-11-27"
+      },
+      {
+        "month": 12,
+        "date": "2026-12-22"
+      }
+    ],
+    "payrollBulletins": [],
+    "bestProjects": []
+  }
+}

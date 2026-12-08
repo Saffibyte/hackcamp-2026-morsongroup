@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Morson Praxis · Communications Dashboard</title>
+  <link rel="icon" href="/assets/morson-roundel.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="tv" data-dept="businessDevelopment">
+  <div class="stage" id="stage">
+    <header class="topbar">
+      <img class="topbar__logo" src="/assets/morson-praxis-white.svg" alt="Morson Praxis">
+      <div class="topbar__dept">
+        <span class="topbar__stripe" aria-hidden="true"></span>
+        <div>
+          <div class="topbar__kicker">Morson Praxis · Communications</div>
+          <h1 class="topbar__title" id="deptTitle">Business Development</h1>
+        </div>
+      </div>
+      <div class="topbar__right">
+        <div class="topbar__period" id="period" aria-live="polite">—</div>
+        <div class="topbar__paused" id="pausedBadge" hidden>❚❚ Paused</div>
+        <ol class="dots" id="dots" aria-label="Department slides"></ol>
+      </div>
+      <span class="foresight" aria-hidden="true"></span>
+    </header>
+
+    <main class="slides" id="slides" aria-live="polite">
+      <div class="slides__loading">Loading dashboard…</div>
+    </main>
+
+    <footer class="ticker" aria-label="Latest news">
+      <span class="ticker__badge">Latest News</span>
+      <div class="ticker__viewport">
+        <div class="ticker__track" id="tickerTrack"></div>
+      </div>
+      <div class="ticker__brand">
+        <small class="ticker__legal"><span>© 2026 Morson Group.</span> <span>Morson Praxis™ — All rights reserved.</span></small>
+        <img class="ticker__logo" src="/assets/morson-group-white.svg" alt="Morson Group">
+      </div>
+    </footer>
+  </div>
+
+  <script src="/metrics.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
